@@ -1,1 +1,1 @@
-# Hotel-Booking-APP
+Hotel Booking Management System
